@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "Красивый закат сегодня",
+    "body": "Смотрите, какой цвет неба...",
+    "avatarUrl": "https://i.pinimg.com/736x/6c/af/96/6caf966dff76635e1e03db23d33a5796.jpg"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "title": "Новый кофе-мастер-класс",
+    "body": "Приходите все!",
+    "avatarUrl": "https://i.pinimg.com/736x/cf/c5/1c/cfc51c0b5c3df03ed7b4d72765b1d2f9.jpg"
+  },
+  {
+    "id": 3,
+    "userId": 3,
+    "title": "Прогулка по набережной",
+    "body": "Вечерний ветер просто невероятный",
+    "avatarUrl": "https://i.pinimg.com/736x/86/59/1c/86591cd8e1117721c38384cd4b2dc2c3.jpg"
+  },
+  {
+    "id": 4,
+    "userId": 1,
+    "title": "Мой новый питомец",
+    "body": "Знакомьтесь, это Барсик",
+    "avatarUrl": "https://i.pinimg.com/736x/6c/af/96/6caf966dff76635e1e03db23d33a5796.jpg"
+  },
+  {
+    "id": 5,
+    "userId": 3,
+    "title": "Рецепт домашней пиццы",
+    "body": "Делюсь секретным ингредиентом",
+    "avatarUrl": "https://i.pinimg.com/736x/86/59/1c/86591cd8e1117721c38384cd4b2dc2c3.jpg"
+  },
+  {
+    "id": 6,
+    "userId": 2,
+    "title": "Утренняя пробежка",
+    "body": "5 км без остановки!",
+    "avatarUrl": "https://i.pinimg.com/736x/cf/c5/1c/cfc51c0b5c3df03ed7b4d72765b1d2f9.jpg"
+  },
+  {
+    "id": 7,
+    "userId": 1,
+    "title": "Книга недели",
+    "body": "Советую всем этот роман",
+    "avatarUrl": "https://i.pinimg.com/736x/6c/af/96/6caf966dff76635e1e03db23d33a5796.jpg"
+  },
+  {
+    "id": 8,
+    "userId": 2,
+    "title": "Фотосессия в парке",
+    "body": "Ищу напарника для съемки",
+    "avatarUrl": "https://i.pinimg.com/736x/cf/c5/1c/cfc51c0b5c3df03ed7b4d72765b1d2f9.jpg"
+  },
+  {
+    "id": 9,
+    "userId": 1,
+    "title": "Вебинар по дизайну",
+    "body": "Бесплатный урок, регистрируйтесь",
+    "avatarUrl": "https://i.pinimg.com/736x/6c/af/96/6caf966dff76635e1e03db23d33a5796.jpg"
+  }
+]

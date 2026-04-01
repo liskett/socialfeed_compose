@@ -1,0 +1,128 @@
+[
+  {
+    "postId": 1,
+    "id": 101,
+    "name": "Анна",
+    "email": "anna@example.com",
+    "body": "Очень красиво! ✨ Где это место?"
+  },
+  {
+    "postId": 1,
+    "id": 102,
+    "name": "Максим",
+    "email": "maxim@example.com",
+    "body": "Невероятные цвета заката! 📸"
+  },
+  {
+    "postId": 2,
+    "id": 201,
+    "name": "Ольга",
+    "email": "olga@example.com",
+    "body": "Записываюсь! Когда следующий мастер-класс? ☕"
+  },
+  {
+    "postId": 2,
+    "id": 202,
+    "name": "Иван",
+    "email": "ivan@example.com",
+    "body": "Было очень познавательно, спасибо!"
+  },
+  {
+    "postId": 3,
+    "id": 301,
+    "name": "Татьяна",
+    "email": "tatiana@example.com",
+    "body": "Обожаю гулять по набережной вечером 🌅"
+  },
+  {
+    "postId": 3,
+    "id": 302,
+    "name": "Сергей",
+    "email": "sergey@example.com",
+    "body": "Ветер действительно классный, присоединюсь в следующий раз!"
+  },
+  {
+    "postId": 4,
+    "id": 401,
+    "name": "Владимир",
+    "email": "vladimir@example.com",
+    "body": "Какой милый котик! 😻 Сколько ему лет?"
+  },
+  {
+    "postId": 4,
+    "id": 402,
+    "name": "Екатерина",
+    "email": "ekaterina@example.com",
+    "body": "Барсик просто прелесть! У меня тоже рыжик 🐱"
+  },
+  {
+    "postId": 5,
+    "id": 501,
+    "name": "Константин",
+    "email": "konstantin@example.com",
+    "body": "А какой секретный ингредиент? Поделитесь! 🍕"
+  },
+  {
+    "postId": 5,
+    "id": 502,
+    "name": "Алина",
+    "email": "alina@example.com",
+    "body": "Приготовила по вашему рецепту - получилось очень вкусно!"
+  },
+  {
+    "postId": 6,
+    "id": 601,
+    "name": "Павел",
+    "email": "pavel@example.com",
+    "body": "Молодец! Тоже начинаю бегать по утрам 🏃"
+  },
+  {
+    "postId": 6,
+    "id": 602,
+    "name": "Ирина",
+    "email": "irina@example.com",
+    "body": "Отличный результат! Как держите мотивацию?"
+  },
+  {
+    "postId": 7,
+    "id": 701,
+    "name": "Светлана",
+    "email": "svetlana@example.com",
+    "body": "Как называется книга? Ищу что почитать 📚"
+  },
+  {
+    "postId": 7,
+    "id": 702,
+    "name": "Роман",
+    "email": "roman@example.com",
+    "body": "Тоже прочитал этот роман, очень рекомендую!"
+  },
+  {
+    "postId": 8,
+    "id": 801,
+    "name": "Александра",
+    "email": "aleksandra@example.com",
+    "body": "Могу быть напарником! Опыт есть 📸"
+  },
+  {
+    "postId": 8,
+    "id": 802,
+    "name": "Максим",
+    "email": "maxim@example.com",
+    "body": "Интересно, а какая тема съемки будет?"
+  },
+  {
+    "postId": 9,
+    "id": 901,
+    "name": "Оксана",
+    "email": "oksana@example.com",
+    "body": "Уже зарегистрировалась! Жду с нетерпением 🎨"
+  },
+  {
+    "postId": 9,
+    "id": 902,
+    "name": "Николай",
+    "email": "nikolay@example.com",
+    "body": "Будет запись вебинара? Не смогу присутствовать"
+  }
+]
